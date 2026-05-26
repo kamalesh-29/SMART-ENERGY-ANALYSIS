@@ -1,0 +1,2802 @@
+[
+    {
+        "alertId": "ALT0001",
+        "customerId": "CUST0116",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 98.54,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0002",
+        "customerId": "CUST0016",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 87.53,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0003",
+        "customerId": "CUST0254",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 93.69,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0004",
+        "customerId": "CUST0073",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 67.77,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0005",
+        "customerId": "CUST0048",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 74.8,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0006",
+        "customerId": "CUST0108",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 93.47,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0007",
+        "customerId": "CUST0091",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 96.03,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0008",
+        "customerId": "CUST0133",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 94.46,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0009",
+        "customerId": "CUST0025",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 82.35,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0010",
+        "customerId": "CUST0013",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 79.34,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0011",
+        "customerId": "CUST0076",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 96.58,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0012",
+        "customerId": "CUST0232",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 85.15,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0013",
+        "customerId": "CUST0166",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 71.57,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0014",
+        "customerId": "CUST0002",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 74.73,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0015",
+        "customerId": "CUST0024",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 93.45,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0016",
+        "customerId": "CUST0275",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 65.86,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0017",
+        "customerId": "CUST0167",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 87.97,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0018",
+        "customerId": "CUST0019",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 97.14,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0019",
+        "customerId": "CUST0092",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 67.29,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0020",
+        "customerId": "CUST0164",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 88.12,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0021",
+        "customerId": "CUST0062",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 65.92,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0022",
+        "customerId": "CUST0117",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 89.16,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0023",
+        "customerId": "CUST0112",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 83.47,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0024",
+        "customerId": "CUST0254",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 96.7,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0025",
+        "customerId": "CUST0063",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 78.2,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0026",
+        "customerId": "CUST0180",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 83.08,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0027",
+        "customerId": "CUST0091",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 85.97,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0028",
+        "customerId": "CUST0295",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 92.36,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0029",
+        "customerId": "CUST0066",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 98.73,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0030",
+        "customerId": "CUST0110",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 70.18,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0031",
+        "customerId": "CUST0227",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 89.41,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0032",
+        "customerId": "CUST0268",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 86.22,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0033",
+        "customerId": "CUST0148",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 94.76,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0034",
+        "customerId": "CUST0182",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 69.51,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0035",
+        "customerId": "CUST0219",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 82.7,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0036",
+        "customerId": "CUST0241",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 68.2,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0037",
+        "customerId": "CUST0283",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 66.59,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0038",
+        "customerId": "CUST0200",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 82.37,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0039",
+        "customerId": "CUST0259",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 93.96,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0040",
+        "customerId": "CUST0196",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 68.44,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0041",
+        "customerId": "CUST0064",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 78.84,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0042",
+        "customerId": "CUST0284",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 96.16,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0043",
+        "customerId": "CUST0046",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 88.25,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0044",
+        "customerId": "CUST0135",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 95.0,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0045",
+        "customerId": "CUST0245",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 76.32,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0046",
+        "customerId": "CUST0068",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 72.32,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0047",
+        "customerId": "CUST0079",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 98.23,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0048",
+        "customerId": "CUST0055",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 75.19,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0049",
+        "customerId": "CUST0178",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 99.56,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0050",
+        "customerId": "CUST0095",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 90.63,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0051",
+        "customerId": "CUST0208",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 78.16,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0052",
+        "customerId": "CUST0109",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 87.9,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0053",
+        "customerId": "CUST0125",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 95.17,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0054",
+        "customerId": "CUST0035",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 83.55,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0055",
+        "customerId": "CUST0204",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 74.62,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0056",
+        "customerId": "CUST0004",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 88.35,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0057",
+        "customerId": "CUST0287",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 91.95,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0058",
+        "customerId": "CUST0077",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 96.01,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0059",
+        "customerId": "CUST0113",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 71.09,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0060",
+        "customerId": "CUST0261",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 88.17,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0061",
+        "customerId": "CUST0293",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 87.92,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0062",
+        "customerId": "CUST0033",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 90.49,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0063",
+        "customerId": "CUST0024",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 76.11,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0064",
+        "customerId": "CUST0090",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 77.85,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0065",
+        "customerId": "CUST0138",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 67.7,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0066",
+        "customerId": "CUST0169",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 74.48,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0067",
+        "customerId": "CUST0296",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 85.68,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0068",
+        "customerId": "CUST0165",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 84.09,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0069",
+        "customerId": "CUST0095",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 81.65,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0070",
+        "customerId": "CUST0071",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 73.85,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0071",
+        "customerId": "CUST0082",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 67.48,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0072",
+        "customerId": "CUST0050",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 90.44,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0073",
+        "customerId": "CUST0077",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 67.56,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0074",
+        "customerId": "CUST0293",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 91.24,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0075",
+        "customerId": "CUST0207",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 83.57,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0076",
+        "customerId": "CUST0208",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 84.77,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0077",
+        "customerId": "CUST0111",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 70.76,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0078",
+        "customerId": "CUST0248",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 67.79,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0079",
+        "customerId": "CUST0068",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 87.76,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0080",
+        "customerId": "CUST0236",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 89.27,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0081",
+        "customerId": "CUST0279",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 77.3,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0082",
+        "customerId": "CUST0293",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 72.09,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0083",
+        "customerId": "CUST0196",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 75.78,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0084",
+        "customerId": "CUST0263",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 87.23,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0085",
+        "customerId": "CUST0120",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 70.05,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0086",
+        "customerId": "CUST0062",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 67.42,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0087",
+        "customerId": "CUST0179",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 93.18,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0088",
+        "customerId": "CUST0145",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 87.34,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0089",
+        "customerId": "CUST0246",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 89.81,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0090",
+        "customerId": "CUST0072",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 98.79,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0091",
+        "customerId": "CUST0203",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 75.79,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0092",
+        "customerId": "CUST0255",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 75.39,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0093",
+        "customerId": "CUST0231",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 95.88,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0094",
+        "customerId": "CUST0215",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 78.46,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0095",
+        "customerId": "CUST0219",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 73.97,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0096",
+        "customerId": "CUST0017",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 79.19,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0097",
+        "customerId": "CUST0162",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 81.41,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0098",
+        "customerId": "CUST0198",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 84.72,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0099",
+        "customerId": "CUST0238",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 67.76,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0100",
+        "customerId": "CUST0071",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 89.29,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0101",
+        "customerId": "CUST0165",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 66.73,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0102",
+        "customerId": "CUST0239",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 71.26,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0103",
+        "customerId": "CUST0057",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 83.46,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0104",
+        "customerId": "CUST0212",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 79.89,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0105",
+        "customerId": "CUST0041",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 86.43,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0106",
+        "customerId": "CUST0202",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 97.2,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0107",
+        "customerId": "CUST0223",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 75.42,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0108",
+        "customerId": "CUST0135",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 91.01,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0109",
+        "customerId": "CUST0132",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 92.63,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0110",
+        "customerId": "CUST0063",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 84.87,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0111",
+        "customerId": "CUST0125",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 74.62,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0112",
+        "customerId": "CUST0146",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 85.06,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0113",
+        "customerId": "CUST0210",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 65.6,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0114",
+        "customerId": "CUST0075",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 66.67,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0115",
+        "customerId": "CUST0257",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 69.48,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0116",
+        "customerId": "CUST0112",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 88.35,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0117",
+        "customerId": "CUST0052",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 70.5,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0118",
+        "customerId": "CUST0293",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 69.51,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0119",
+        "customerId": "CUST0059",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 91.58,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0120",
+        "customerId": "CUST0168",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 96.38,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0121",
+        "customerId": "CUST0099",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 87.0,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0122",
+        "customerId": "CUST0190",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 81.49,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0123",
+        "customerId": "CUST0065",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 73.53,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0124",
+        "customerId": "CUST0155",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 84.78,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0125",
+        "customerId": "CUST0196",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 70.18,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0126",
+        "customerId": "CUST0291",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 93.72,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0127",
+        "customerId": "CUST0183",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 69.76,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0128",
+        "customerId": "CUST0105",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 76.63,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0129",
+        "customerId": "CUST0183",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 89.67,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0130",
+        "customerId": "CUST0098",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 85.32,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0131",
+        "customerId": "CUST0002",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 97.8,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0132",
+        "customerId": "CUST0294",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 72.62,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0133",
+        "customerId": "CUST0134",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 84.28,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0134",
+        "customerId": "CUST0133",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 78.84,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0135",
+        "customerId": "CUST0044",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 72.78,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0136",
+        "customerId": "CUST0025",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 75.35,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0137",
+        "customerId": "CUST0098",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 70.5,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0138",
+        "customerId": "CUST0018",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 71.8,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0139",
+        "customerId": "CUST0150",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 74.25,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0140",
+        "customerId": "CUST0056",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 75.51,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0141",
+        "customerId": "CUST0297",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 82.6,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0142",
+        "customerId": "CUST0277",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 66.14,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0143",
+        "customerId": "CUST0073",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 95.03,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0144",
+        "customerId": "CUST0299",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 70.34,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0145",
+        "customerId": "CUST0250",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 96.04,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0146",
+        "customerId": "CUST0239",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 71.57,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0147",
+        "customerId": "CUST0155",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 94.37,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0148",
+        "customerId": "CUST0080",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 83.73,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0149",
+        "customerId": "CUST0025",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 70.65,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0150",
+        "customerId": "CUST0217",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 76.81,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0151",
+        "customerId": "CUST0173",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 71.94,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0152",
+        "customerId": "CUST0267",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 86.76,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0153",
+        "customerId": "CUST0005",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 65.57,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0154",
+        "customerId": "CUST0206",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 99.6,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0155",
+        "customerId": "CUST0105",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 73.02,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0156",
+        "customerId": "CUST0102",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 79.25,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0157",
+        "customerId": "CUST0035",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 88.39,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0158",
+        "customerId": "CUST0234",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 97.56,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0159",
+        "customerId": "CUST0225",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 69.96,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0160",
+        "customerId": "CUST0178",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 73.69,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0161",
+        "customerId": "CUST0089",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 87.4,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0162",
+        "customerId": "CUST0029",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 97.86,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0163",
+        "customerId": "CUST0119",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 84.41,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0164",
+        "customerId": "CUST0250",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 73.2,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0165",
+        "customerId": "CUST0139",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 66.63,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0166",
+        "customerId": "CUST0235",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 98.03,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0167",
+        "customerId": "CUST0047",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 90.05,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0168",
+        "customerId": "CUST0068",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 66.82,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0169",
+        "customerId": "CUST0030",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 93.42,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0170",
+        "customerId": "CUST0133",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 81.14,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0171",
+        "customerId": "CUST0244",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 76.21,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0172",
+        "customerId": "CUST0212",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 86.72,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0173",
+        "customerId": "CUST0136",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 78.48,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0174",
+        "customerId": "CUST0275",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 70.38,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0175",
+        "customerId": "CUST0076",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 82.65,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0176",
+        "customerId": "CUST0093",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 76.05,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0177",
+        "customerId": "CUST0300",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 78.45,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0178",
+        "customerId": "CUST0131",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 90.29,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0179",
+        "customerId": "CUST0127",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 73.69,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0180",
+        "customerId": "CUST0232",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 91.85,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0181",
+        "customerId": "CUST0096",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 69.54,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0182",
+        "customerId": "CUST0025",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 83.53,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0183",
+        "customerId": "CUST0121",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 99.29,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0184",
+        "customerId": "CUST0026",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 80.86,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0185",
+        "customerId": "CUST0249",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 89.21,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0186",
+        "customerId": "CUST0078",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 68.61,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0187",
+        "customerId": "CUST0182",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 85.88,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0188",
+        "customerId": "CUST0253",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 71.03,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0189",
+        "customerId": "CUST0253",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 91.12,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0190",
+        "customerId": "CUST0113",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 80.86,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0191",
+        "customerId": "CUST0011",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 94.91,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0192",
+        "customerId": "CUST0074",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 78.11,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0193",
+        "customerId": "CUST0165",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 85.63,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0194",
+        "customerId": "CUST0099",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 90.83,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0195",
+        "customerId": "CUST0277",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 72.06,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0196",
+        "customerId": "CUST0151",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 80.45,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0197",
+        "customerId": "CUST0157",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 94.34,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0198",
+        "customerId": "CUST0261",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 85.25,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0199",
+        "customerId": "CUST0007",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 81.22,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0200",
+        "customerId": "CUST0006",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 86.42,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0201",
+        "customerId": "CUST0260",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 67.49,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0202",
+        "customerId": "CUST0098",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 82.34,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0203",
+        "customerId": "CUST0204",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 87.15,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0204",
+        "customerId": "CUST0082",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 90.86,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0205",
+        "customerId": "CUST0120",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 71.46,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0206",
+        "customerId": "CUST0243",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 92.74,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0207",
+        "customerId": "CUST0184",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 70.36,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0208",
+        "customerId": "CUST0042",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 77.19,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0209",
+        "customerId": "CUST0073",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 69.67,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0210",
+        "customerId": "CUST0294",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 70.27,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0211",
+        "customerId": "CUST0060",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 76.26,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0212",
+        "customerId": "CUST0112",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 70.29,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0213",
+        "customerId": "CUST0162",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 79.04,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0214",
+        "customerId": "CUST0126",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 88.33,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0215",
+        "customerId": "CUST0210",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 93.85,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0216",
+        "customerId": "CUST0093",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 80.06,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0217",
+        "customerId": "CUST0172",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 86.76,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0218",
+        "customerId": "CUST0283",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 68.39,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0219",
+        "customerId": "CUST0055",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 87.85,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0220",
+        "customerId": "CUST0023",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 85.03,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0221",
+        "customerId": "CUST0081",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 93.58,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0222",
+        "customerId": "CUST0091",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 68.29,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0223",
+        "customerId": "CUST0040",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 91.15,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0224",
+        "customerId": "CUST0191",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 70.36,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0225",
+        "customerId": "CUST0279",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 83.7,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0226",
+        "customerId": "CUST0153",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 68.63,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0227",
+        "customerId": "CUST0272",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 74.15,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0228",
+        "customerId": "CUST0200",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 99.51,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0229",
+        "customerId": "CUST0001",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 92.73,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0230",
+        "customerId": "CUST0292",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 96.95,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0231",
+        "customerId": "CUST0227",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 81.77,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0232",
+        "customerId": "CUST0267",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 92.08,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0233",
+        "customerId": "CUST0206",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 98.01,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0234",
+        "customerId": "CUST0160",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 85.79,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0235",
+        "customerId": "CUST0112",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 87.98,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0236",
+        "customerId": "CUST0073",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 93.22,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0237",
+        "customerId": "CUST0039",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 71.39,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0238",
+        "customerId": "CUST0033",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 74.92,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0239",
+        "customerId": "CUST0273",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 92.77,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0240",
+        "customerId": "CUST0145",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 97.72,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0241",
+        "customerId": "CUST0047",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 95.11,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0242",
+        "customerId": "CUST0079",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 85.53,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0243",
+        "customerId": "CUST0295",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 68.37,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0244",
+        "customerId": "CUST0264",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 68.87,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0245",
+        "customerId": "CUST0030",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 95.54,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0246",
+        "customerId": "CUST0210",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 90.74,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0247",
+        "customerId": "CUST0002",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 65.19,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0248",
+        "customerId": "CUST0083",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 76.75,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0249",
+        "customerId": "CUST0097",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 65.13,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0250",
+        "customerId": "CUST0168",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 74.43,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0251",
+        "customerId": "CUST0282",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 97.64,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0252",
+        "customerId": "CUST0214",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 70.96,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0253",
+        "customerId": "CUST0031",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 78.89,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0254",
+        "customerId": "CUST0084",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 91.39,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0255",
+        "customerId": "CUST0117",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 94.45,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0256",
+        "customerId": "CUST0257",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 96.16,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0257",
+        "customerId": "CUST0110",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 79.22,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0258",
+        "customerId": "CUST0259",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 87.16,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0259",
+        "customerId": "CUST0091",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 80.88,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0260",
+        "customerId": "CUST0223",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 75.63,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0261",
+        "customerId": "CUST0001",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 71.63,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0262",
+        "customerId": "CUST0103",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 90.02,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0263",
+        "customerId": "CUST0051",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 94.64,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0264",
+        "customerId": "CUST0179",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 81.09,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0265",
+        "customerId": "CUST0271",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 76.36,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0266",
+        "customerId": "CUST0208",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 82.21,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0267",
+        "customerId": "CUST0023",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 91.37,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0268",
+        "customerId": "CUST0298",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 65.22,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0269",
+        "customerId": "CUST0137",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 91.88,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0270",
+        "customerId": "CUST0240",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 80.52,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0271",
+        "customerId": "CUST0060",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 97.05,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0272",
+        "customerId": "CUST0181",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 79.62,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0273",
+        "customerId": "CUST0278",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 77.21,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0274",
+        "customerId": "CUST0092",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 99.57,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0275",
+        "customerId": "CUST0201",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 77.87,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0276",
+        "customerId": "CUST0274",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 91.65,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0277",
+        "customerId": "CUST0295",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 69.83,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0278",
+        "customerId": "CUST0105",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 86.52,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0279",
+        "customerId": "CUST0176",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 72.8,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0280",
+        "customerId": "CUST0223",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 91.66,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0281",
+        "customerId": "CUST0070",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 95.07,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0282",
+        "customerId": "CUST0228",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 86.9,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0283",
+        "customerId": "CUST0211",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 85.6,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0284",
+        "customerId": "CUST0033",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 85.04,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0285",
+        "customerId": "CUST0249",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 84.63,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0286",
+        "customerId": "CUST0158",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 73.9,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0287",
+        "customerId": "CUST0293",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 79.16,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0288",
+        "customerId": "CUST0261",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 93.02,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0289",
+        "customerId": "CUST0058",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 81.13,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0290",
+        "customerId": "CUST0235",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 97.94,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0291",
+        "customerId": "CUST0106",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 90.58,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0292",
+        "customerId": "CUST0195",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 92.1,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0293",
+        "customerId": "CUST0136",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 76.03,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0294",
+        "customerId": "CUST0264",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 95.57,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0295",
+        "customerId": "CUST0088",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 94.17,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0296",
+        "customerId": "CUST0084",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 69.87,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0297",
+        "customerId": "CUST0021",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 78.97,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0298",
+        "customerId": "CUST0010",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 71.25,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0299",
+        "customerId": "CUST0184",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 68.64,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0300",
+        "customerId": "CUST0001",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 95.62,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0301",
+        "customerId": "CUST0022",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 81.84,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0302",
+        "customerId": "CUST0243",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 94.09,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0303",
+        "customerId": "CUST0284",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 79.52,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0304",
+        "customerId": "CUST0008",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 97.3,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0305",
+        "customerId": "CUST0190",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 66.65,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0306",
+        "customerId": "CUST0024",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 90.14,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0307",
+        "customerId": "CUST0053",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 96.01,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0308",
+        "customerId": "CUST0105",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 96.8,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0309",
+        "customerId": "CUST0199",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 68.39,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0310",
+        "customerId": "CUST0290",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 93.81,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0311",
+        "customerId": "CUST0222",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 84.87,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0312",
+        "customerId": "CUST0010",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 83.53,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0313",
+        "customerId": "CUST0213",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 66.09,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0314",
+        "customerId": "CUST0219",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 96.01,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0315",
+        "customerId": "CUST0025",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 74.47,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0316",
+        "customerId": "CUST0156",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 69.59,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0317",
+        "customerId": "CUST0202",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 74.57,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0318",
+        "customerId": "CUST0217",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 96.49,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0319",
+        "customerId": "CUST0192",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 75.5,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0320",
+        "customerId": "CUST0194",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 92.48,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0321",
+        "customerId": "CUST0060",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 96.76,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0322",
+        "customerId": "CUST0245",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 76.01,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0323",
+        "customerId": "CUST0092",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 97.77,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0324",
+        "customerId": "CUST0064",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 65.28,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0325",
+        "customerId": "CUST0111",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 80.34,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0326",
+        "customerId": "CUST0133",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 75.72,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0327",
+        "customerId": "CUST0156",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 75.07,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0328",
+        "customerId": "CUST0191",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 72.78,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0329",
+        "customerId": "CUST0168",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 68.36,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0330",
+        "customerId": "CUST0274",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 75.91,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0331",
+        "customerId": "CUST0042",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 75.03,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0332",
+        "customerId": "CUST0112",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 70.8,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0333",
+        "customerId": "CUST0002",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 78.76,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0334",
+        "customerId": "CUST0047",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 97.43,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0335",
+        "customerId": "CUST0122",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 87.1,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0336",
+        "customerId": "CUST0254",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 79.85,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0337",
+        "customerId": "CUST0275",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 90.53,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0338",
+        "customerId": "CUST0285",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 89.86,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0339",
+        "customerId": "CUST0284",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 70.97,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0340",
+        "customerId": "CUST0088",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 69.88,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0341",
+        "customerId": "CUST0052",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 69.04,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0342",
+        "customerId": "CUST0251",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 86.46,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0343",
+        "customerId": "CUST0035",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 76.73,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0344",
+        "customerId": "CUST0271",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 77.68,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0345",
+        "customerId": "CUST0133",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 80.85,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0346",
+        "customerId": "CUST0242",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 91.69,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0347",
+        "customerId": "CUST0183",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 75.38,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0348",
+        "customerId": "CUST0058",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 69.16,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0349",
+        "customerId": "CUST0293",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 71.96,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0350",
+        "customerId": "CUST0105",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 76.63,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0351",
+        "customerId": "CUST0262",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 66.06,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0352",
+        "customerId": "CUST0064",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 72.6,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0353",
+        "customerId": "CUST0036",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 73.36,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0354",
+        "customerId": "CUST0219",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 82.9,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0355",
+        "customerId": "CUST0286",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 77.31,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0356",
+        "customerId": "CUST0246",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 81.59,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0357",
+        "customerId": "CUST0147",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 80.17,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0358",
+        "customerId": "CUST0033",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 71.34,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0359",
+        "customerId": "CUST0157",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 76.4,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0360",
+        "customerId": "CUST0168",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 81.84,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0361",
+        "customerId": "CUST0052",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 84.7,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0362",
+        "customerId": "CUST0183",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 88.93,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0363",
+        "customerId": "CUST0150",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 95.34,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0364",
+        "customerId": "CUST0045",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 80.45,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0365",
+        "customerId": "CUST0084",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 93.24,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0366",
+        "customerId": "CUST0159",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 72.33,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0367",
+        "customerId": "CUST0070",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 86.1,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0368",
+        "customerId": "CUST0193",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 74.14,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0369",
+        "customerId": "CUST0027",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 85.51,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0370",
+        "customerId": "CUST0019",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 66.68,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0371",
+        "customerId": "CUST0246",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 85.15,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0372",
+        "customerId": "CUST0175",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 68.32,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0373",
+        "customerId": "CUST0277",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 79.29,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0374",
+        "customerId": "CUST0148",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 87.7,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0375",
+        "customerId": "CUST0142",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 92.1,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0376",
+        "customerId": "CUST0235",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 77.94,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0377",
+        "customerId": "CUST0288",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 93.75,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0378",
+        "customerId": "CUST0169",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 77.16,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0379",
+        "customerId": "CUST0266",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 94.41,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0380",
+        "customerId": "CUST0092",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 67.49,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0381",
+        "customerId": "CUST0276",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 88.05,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0382",
+        "customerId": "CUST0071",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 83.46,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0383",
+        "customerId": "CUST0232",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 81.13,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0384",
+        "customerId": "CUST0298",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 75.44,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0385",
+        "customerId": "CUST0169",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 92.57,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0386",
+        "customerId": "CUST0218",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 91.54,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0387",
+        "customerId": "CUST0268",
+        "alertReason": "Peak Hour Overload",
+        "consumptionScore": 99.27,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0388",
+        "customerId": "CUST0043",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 90.34,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0389",
+        "customerId": "CUST0108",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 82.55,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0390",
+        "customerId": "CUST0275",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 92.06,
+        "alertStatus": "Investigating"
+    },
+    {
+        "alertId": "ALT0391",
+        "customerId": "CUST0252",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 67.78,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0392",
+        "customerId": "CUST0296",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 95.97,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0393",
+        "customerId": "CUST0294",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 94.09,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0394",
+        "customerId": "CUST0240",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 66.64,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0395",
+        "customerId": "CUST0076",
+        "alertReason": "Suspicious Night Usage",
+        "consumptionScore": 95.06,
+        "alertStatus": "Critical"
+    },
+    {
+        "alertId": "ALT0396",
+        "customerId": "CUST0300",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 72.71,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0397",
+        "customerId": "CUST0046",
+        "alertReason": "Sudden Consumption Spike",
+        "consumptionScore": 90.98,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0398",
+        "customerId": "CUST0238",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 91.83,
+        "alertStatus": "Resolved"
+    },
+    {
+        "alertId": "ALT0399",
+        "customerId": "CUST0100",
+        "alertReason": "Possible Meter Tampering",
+        "consumptionScore": 88.5,
+        "alertStatus": "Open"
+    },
+    {
+        "alertId": "ALT0400",
+        "customerId": "CUST0063",
+        "alertReason": "Abnormal High Usage",
+        "consumptionScore": 85.09,
+        "alertStatus": "Open"
+    }
+]
